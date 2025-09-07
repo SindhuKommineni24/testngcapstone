@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-07T12:23:19 IST" name="Default suite" finished-at="2025-09-07T12:23:59 IST" duration-ms="39585">
+    <groups>
+      <group name="regression">
+        <method signature="EndtoEnd.addToCartTest()[pri:2, instance:project.EndtoEnd@c730b35]" name="addToCartTest" class="project.EndtoEnd"/>
+        <method signature="EndtoEnd.purchaseTest()[pri:3, instance:project.EndtoEnd@c730b35]" name="purchaseTest" class="project.EndtoEnd"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="EndtoEnd.signUpAndLoginTest()[pri:1, instance:project.EndtoEnd@c730b35]" name="signUpAndLoginTest" class="project.EndtoEnd"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-09-07T12:23:19 IST" name="Default test" finished-at="2025-09-07T12:23:59 IST" duration-ms="39585">
+      <class name="project.EndtoEnd">
+        <test-method is-config="true" signature="setup()[pri:0, instance:project.EndtoEnd@c730b35]" started-at="2025-09-07T12:23:19 IST" name="setup" finished-at="2025-09-07T12:23:24 IST" duration-ms="5205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="signUpAndLoginTest()[pri:1, instance:project.EndtoEnd@c730b35]" started-at="2025-09-07T12:23:25 IST" name="signUpAndLoginTest" finished-at="2025-09-07T12:23:38 IST" duration-ms="13699" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signUpAndLoginTest -->
+        <test-method signature="addToCartTest()[pri:2, instance:project.EndtoEnd@c730b35]" started-at="2025-09-07T12:23:38 IST" name="addToCartTest" finished-at="2025-09-07T12:23:45 IST" depends-on-methods="project.EndtoEnd.signUpAndLoginTest" duration-ms="7008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartTest -->
+        <test-method signature="purchaseTest()[pri:3, instance:project.EndtoEnd@c730b35]" started-at="2025-09-07T12:23:45 IST" name="purchaseTest" finished-at="2025-09-07T12:23:57 IST" depends-on-methods="project.EndtoEnd.addToCartTest" duration-ms="12084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- purchaseTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:project.EndtoEnd@c730b35]" started-at="2025-09-07T12:23:57 IST" name="tearDown" finished-at="2025-09-07T12:23:59 IST" duration-ms="1390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- project.EndtoEnd -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
